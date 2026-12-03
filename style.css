@@ -1,0 +1,275 @@
+
+/* ------------------------------
+   Portfolio - Main Styling
+-------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background: #fffaf5;
+    color: #3e3038;
+    line-height: 1.7;
+}
+
+/* Main background */
+
+body {
+    background: linear-gradient(
+        135deg,
+        #fffaf5,
+        #f7eaf0,
+        #f0e6ed
+    );
+}
+
+/* Navigation */
+
+nav {
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 250, 245, 0.92);
+    box-shadow: 0 3px 15px rgba(70, 40, 55, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #543849;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 12px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #b56b87;
+}
+
+/* Main sections */
+
+section {
+    padding: 75px 10%;
+}
+
+h1, h2, h3 {
+    color: #56364a;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #66535e;
+}
+
+/* Hero section */
+
+#home, .hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+#home p, .hero p {
+    max-width: 650px;
+    font-size: 1.1rem;
+}
+
+/* Profile image */
+
+img {
+    max-width: 100%;
+}
+
+.profile img,
+#home img,
+.hero img {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #f1d6e1;
+    box-shadow: 0 8px 25px rgba(91, 53, 72, 0.15);
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+button,
+.btn,
+.button {
+    display: inline-block;
+    background: #89556f;
+    color: #fffaf5;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover,
+.btn:hover,
+.button:hover {
+    background: #603d52;
+    transform: translateY(-3px);
+}
+
+/* About section */
+
+#about {
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 25px;
+    margin: 30px 6%;
+    padding: 60px 8%;
+    box-shadow: 0 8px 30px rgba(70, 40, 55, 0.06);
+}
+
+/* Skills section */
+
+#skills {
+    text-align: center;
+}
+
+.skill,
+.skills li {
+    display: inline-block;
+    background: #f3dfe8;
+    color: #70465c;
+    padding: 10px 20px;
+    margin: 8px;
+    border-radius: 25px;
+    font-weight: 500;
+}
+
+/* Certificates and project cards */
+
+#certificates,
+#projects {
+    text-align: center;
+}
+
+.card,
+.certificate-card,
+.project-card {
+    background: #fffdfb;
+    padding: 25px;
+    margin: 15px;
+    border-radius: 18px;
+    box-shadow: 0 6px 22px rgba(70, 40, 55, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover,
+.certificate-card:hover,
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(70, 40, 55, 0.14);
+}
+
+.card img,
+.certificate-card img,
+.project-card img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* Contact section */
+
+#contact {
+    text-align: center;
+    background: #f1e2e9;
+    border-radius: 25px;
+    margin: 30px 6%;
+    padding: 60px 8%;
+}
+
+#contact a {
+    color: #75465e;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#contact a:hover {
+    color: #b56b87;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #543849;
+    color: #fffaf5;
+}
+
+footer p {
+    color: #fffaf5;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+
+    #home, .hero {
+        min-height: 65vh;
+    }
+
+    #about, #contact {
+        margin: 20px 4%;
+        padding: 35px 6%;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+    }
+}
